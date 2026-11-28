@@ -60,7 +60,7 @@ export const GeminiService: Service = async (client) => {
 
     try {
       const chat = ai.chats.create({
-        model: "gemini-4-carbon",
+        model: "gemini-3.5-flash-lite",
         history,
       });
 
