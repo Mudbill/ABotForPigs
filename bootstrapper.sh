@@ -2,6 +2,6 @@
 
 while true
 do
-npm run start
+bun run start
 sleep 3
 done
